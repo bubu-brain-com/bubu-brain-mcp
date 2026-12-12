@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bubu-brain-com/bubu-brain",
+  "title": "BUBU BRAIN MCP Bridge",
+  "description": "Connect local stdio clients to a self-hosted BUBU BRAIN MCP gateway.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bubu-brain.com",
+  "repository": {
+    "url": "https://github.com/bubu-brain-com/bubu-brain-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "bubu-brain-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BUBU_MCP_URL",
+          "description": "Full gateway MCP URL, e.g. https://memory.example.com/mcp. HTTP only on loopback.",
+          "isRequired": true,
+          "isSecret": false
+        },
+        {
+          "name": "BUBU_API_KEY",
+          "description": "Scoped agent key. Set exactly one of BUBU_API_KEY and BUBU_API_KEY_FILE.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "BUBU_API_KEY_FILE",
+          "description": "Path to a file containing only your API key (alternative to BUBU_API_KEY)",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "filepath"
+        },
+        {
+          "name": "BUBU_TENANT_ID",
+          "description": "Optional core/tenant ID sent as X-Tenant-Id header",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "BUBU_TIMEOUT_MS",
+          "description": "Request timeout in milliseconds (default 30000, max 600000)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

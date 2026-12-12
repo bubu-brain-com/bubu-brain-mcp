@@ -1,0 +1,39 @@
+{
+  "name": "bubu-brain-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.bubu-brain-com/bubu-brain",
+  "description": "Connect stdio MCP clients to your BUBU BRAIN Streamable HTTP gateway.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "bubu-brain-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bubu-brain",
+    "ai-memory",
+    "self-hosted",
+    "rust",
+    "claude",
+    "cursor",
+    "openclaw"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bubu-brain-com/bubu-brain-mcp.git"
+  },
+  "homepage": "https://bubu-brain.com",
+  "bugs": {
+    "url": "https://github.com/bubu-brain-com/bubu-brain-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
